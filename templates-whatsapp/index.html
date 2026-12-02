@@ -1,0 +1,400 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#4b342c">
+<title>Templates de WhatsApp — Jaqueline Amaro</title>
+<meta name="description" content="Monte um template de WhatsApp aprovado: descubra se é Utility, Marketing ou Autenticação, confira o que causa reprovação e copie o código pronto para a Meta. Grátis, por Jaqueline Amaro.">
+<link rel="canonical" href="https://www.jaquelineamaro.com.br/templates-whatsapp/">
+<meta property="og:title" content="Monte o seu template de WhatsApp aprovado">
+<meta property="og:description" content="Utility, Marketing ou Autenticação: a página decide, monta e confere.">
+<meta property="og:image" content="https://www.jaquelineamaro.com.br/og-portfolio.jpg">
+<style>
+:root{--blue:#bbdcf0;--deepblue:#789db5;--brown:#4b342c;--ink:#342720;--muted:#756359;--cream:#fff8e9;--paper:#fff9eb;--butter:#f5e4a0;--line:#4b342c26;--ok:#5d8a5a;--okbg:#e5f0dc;--radius:24px}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+h2[tabindex]:focus{outline:none}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--blue);color:var(--ink);font-family:Inter,'Trebuchet MS',Arial,sans-serif;line-height:1.5;overflow-x:hidden}
+a{color:inherit}
+button,input,textarea,select{font:inherit;color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+header.top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:22px 0}
+.logo{background:var(--cream);color:var(--brown);font:700 22px Georgia,serif;border-radius:40px;padding:9px 16px;text-decoration:none}
+.pills{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+.pill{background:var(--cream);color:var(--brown);border-radius:99px;padding:10px 16px;font-size:12px;font-weight:700;text-decoration:none}
+.hero{padding:18px 0 26px}
+.eyebrow{font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--brown);opacity:.8}
+h1{font:500 clamp(36px,6vw,72px)/1 Georgia,serif;letter-spacing:-.04em;margin:10px 0 14px;color:var(--brown)}
+h2{font:500 clamp(26px,3.2vw,38px)/1.08 Georgia,serif;letter-spacing:-.03em;margin:4px 0 8px;color:var(--brown)}
+h3{font:500 22px/1.15 Georgia,serif;letter-spacing:-.02em;margin:0;color:var(--brown)}
+.lead{font-size:clamp(17px,1.7vw,21px);max-width:760px;margin:0}
+.quote{margin:18px 0 0;max-width:760px;background:var(--paper);border-left:4px solid var(--brown);border-radius:14px;padding:12px 16px;font-size:14px;color:var(--muted)}
+.quote b{color:var(--brown)}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(18px,3vw,32px)}
+.notice{background:var(--butter);border-radius:16px;padding:12px 16px;font-size:14px;margin-bottom:16px}
+/* stepper */
+.stepper{display:flex;gap:6px;align-items:center;margin-bottom:22px;overflow-x:auto;padding-bottom:4px}
+.st{display:flex;align-items:center;gap:7px;font-size:13px;color:var(--muted);white-space:nowrap;flex:1 0 auto}
+.st .dot{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:800;border:1.5px solid var(--line);background:var(--cream)}
+.st.on{color:var(--brown);font-weight:800}
+.st.on .dot{background:var(--brown);color:var(--cream);border-color:var(--brown)}
+.st.done .dot{background:var(--ok);color:#fff;border-color:var(--ok)}
+.st .bar{flex:1;height:2px;background:var(--line);min-width:14px}
+.st.done .bar{background:var(--ok)}
+.sub{color:var(--muted);margin:0 0 18px;max-width:760px}
+.panel[hidden]{display:none}
+/* form */
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 20px}
+.full{grid-column:1/-1}
+label.f{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:700;color:var(--brown)}
+label.f small,.hint{font-weight:400;color:var(--muted);font-size:13px}
+input[type=text],input[type=email],textarea,select{width:100%;border:1px solid #4b342c40;border-radius:14px;background:#fff;padding:11px 13px;font-size:15px}
+textarea{min-height:92px;resize:vertical}
+input:focus,textarea:focus,select:focus,button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--deepblue);outline-offset:2px}
+fieldset{border:0;margin:0;padding:0;min-width:0}
+legend{font-size:14px;font-weight:700;color:var(--brown);margin-bottom:6px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid #4b342c55;background:#fff;border-radius:99px;padding:8px 13px;font-size:14px;cursor:pointer;user-select:none}
+.chip[aria-pressed=true]{background:var(--brown);color:var(--cream);border-color:var(--brown)}
+.actions{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:24px;padding-top:18px;border-top:1px solid var(--line)}
+.btn{border:0;border-radius:99px;padding:13px 20px;font-size:14px;font-weight:800;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:8px}
+.btn.main{background:var(--brown);color:var(--cream)}
+.btn.ghost{background:transparent;border:1px solid var(--brown);color:var(--brown)}
+.btn.small{padding:8px 13px;font-size:12px}
+.err{color:#a1361f;font-size:14px;font-weight:700;min-height:20px;margin-top:8px}
+/* analysis */
+.analysis{display:grid;grid-template-columns:160px 1fr;gap:26px;align-items:center}
+.ring{width:140px;height:140px;border-radius:50%;display:grid;place-items:center;background:conic-gradient(var(--brown) var(--p,0%),#4b342c1f 0);position:relative}
+.ring::after{content:"";position:absolute;inset:12px;border-radius:50%;background:var(--paper)}
+.ring span{position:relative;z-index:1;text-align:center;font:500 30px Georgia,serif;color:var(--brown)}
+.ring small{display:block;font:700 10px Inter,Arial,sans-serif;letter-spacing:.12em;color:var(--muted)}
+.tasks{display:flex;flex-direction:column;gap:8px;list-style:none;margin:0;padding:0}
+.tasks li{border-radius:12px;padding:11px 14px;background:#fff;color:var(--muted);font-size:14px;transition:.3s}
+.tasks li.now{background:var(--brown);color:var(--cream);font-weight:700}
+.tasks li.ok{background:var(--okbg);color:#2f5a2c}
+/* agents */
+.agents{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.agent{background:#fff;border:1.5px solid var(--line);border-radius:20px;padding:18px;display:flex;flex-direction:column;gap:10px}
+.agent.sel{border-color:var(--brown);box-shadow:0 0 0 2px var(--brown) inset}
+.tag{display:inline-block;align-self:flex-start;background:var(--butter);color:var(--brown);border-radius:99px;padding:4px 10px;font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase}
+.tag.rec{background:var(--okbg);color:#2f5a2c}
+.agent ul{margin:0;padding-left:18px;font-size:14px}
+.agent .say{font-style:italic;font-size:14px;background:var(--cream);border-radius:12px;padding:10px 12px;color:var(--muted);margin-top:auto}
+.k{font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--deepblue)}
+/* criteria */
+.scale{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-bottom:8px}
+.scale i{height:9px;border-radius:9px;display:block}
+.scale-l{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;font-size:12px;color:var(--muted);text-align:center;margin-bottom:16px}
+.crit{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.crit div{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 16px;font-size:14px}
+.crit div.go{border:1.5px solid var(--ok);background:#f4faef}
+.crit b{display:block;color:var(--brown);font-size:15px;margin-bottom:4px}
+/* prompt */
+.summary{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:16px}
+.summary div{background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px 14px;font-size:14px}
+.prompt{width:100%;min-height:420px;font:13px/1.55 ui-monospace,Menlo,Consolas,monospace;background:#fff;border-radius:16px;padding:16px;white-space:pre-wrap}
+.toolbar{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 0}
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%) translateY(120px);background:var(--brown);color:var(--cream);padding:12px 18px;border-radius:14px;font-size:14px;font-weight:700;transition:.3s;z-index:9}
+.toast.show{transform:translateX(-50%) translateY(0)}
+/* routine */
+.tools{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:22px}
+.tools div{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px;font-size:14px}
+.tools b{display:block;color:var(--brown);margin-bottom:4px}
+.searches{display:flex;flex-direction:column;gap:8px;margin:10px 0 22px}
+.search{display:flex;gap:10px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px 12px}
+.search code{flex:1;font-size:12.5px;word-break:break-word;white-space:pre-wrap}
+.cols{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 22px}
+.cols span{background:var(--cream);border:1px solid var(--line);border-radius:8px;padding:4px 8px;font-size:12.5px}
+.checklist{margin:0;padding-left:20px}
+.checklist li{margin:4px 0}
+/* connect + course */
+section.block{margin-top:22px}
+.flow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:14px}
+.flow div{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px;font-size:14px;position:relative}
+.flow div.dark{background:var(--brown);color:var(--cream)}
+.flow div.dark b{color:var(--cream)}
+.flow b{display:block;color:var(--brown);margin:6px 0 2px}
+.num{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--cream);color:var(--brown);font-size:12px;font-weight:800;border:1px solid var(--line)}
+.lessons{display:flex;flex-direction:column;gap:10px;margin-top:14px}
+details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:0 16px}
+summary{cursor:pointer;list-style:none;padding:15px 0;font-weight:800;color:var(--brown);display:flex;gap:10px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";margin-left:auto;font-size:20px;font-weight:400}
+details[open] summary::after{content:"–"}
+details>div{padding:0 0 16px;font-size:15px}
+details p{margin:0 0 10px}
+details ul{margin:0 0 10px;padding-left:20px}
+.foot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:13px;color:var(--brown);padding:30px 0 50px}
+/* caminho */
+.path{display:flex;flex-direction:column;gap:14px;margin-top:16px;counter-reset:p}
+.pstep{display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:start}
+.pstep .n{width:40px;height:40px;border-radius:50%;background:var(--brown);color:var(--cream);display:grid;place-items:center;font:500 18px Georgia,serif}
+.pstep>div{min-width:0}
+.pstep h3{margin:6px 0 4px}
+.pstep p{margin:0 0 8px;font-size:15px}
+.term{background:#2b1f1a;color:#f6ead2;border-radius:14px;overflow:hidden;margin:6px 0 4px}
+.term-bar{display:flex;align-items:center;gap:6px;padding:8px 12px;background:#3a2a23;font-size:11px;color:#d9c7a8;letter-spacing:.06em;text-transform:uppercase}
+.term-bar i{width:9px;height:9px;border-radius:50%;background:#e7a29a;display:block}
+.term-bar i:nth-child(2){background:var(--butter)}.term-bar i:nth-child(3){background:#b9d9a6}
+.term-bar button{margin-left:auto;background:var(--cream);color:var(--brown);border:0;border-radius:99px;padding:5px 11px;font-size:11px;font-weight:800;cursor:pointer}
+.term pre{margin:0;padding:12px 14px;font:13px/1.6 ui-monospace,Menlo,Consolas,monospace;white-space:pre-wrap;word-break:break-word}
+.term pre b{color:var(--butter);font-weight:400}
+.warn{background:var(--butter);border-radius:12px;padding:10px 12px;font-size:14px}
+.tip{font-size:13px;color:var(--muted)}
+@media(max-width:600px){.pstep{grid-template-columns:1fr}.pstep .n{width:34px;height:34px;font-size:15px}}
+.report{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px;font-size:13px}
+.rp-head{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center;font-size:15px;color:var(--brown)}
+.rp-sub{margin:6px 0 12px;color:var(--muted)}
+.rp-kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-bottom:12px}
+.rp-kpis div{background:var(--cream);border-radius:12px;padding:8px 10px;color:var(--muted)}
+.rp-kpis b{display:block;font:500 24px Georgia,serif;color:var(--brown)}
+.rp-scroll{overflow-x:auto;border:1px solid var(--line);border-radius:12px}
+.report table{border-collapse:collapse;width:100%;min-width:760px}
+.report th{background:var(--brown);color:var(--cream);text-align:left;font-size:11px;padding:7px 8px;font-weight:700}
+.report td{border-top:1px solid var(--line);padding:8px;vertical-align:top}
+.report small{color:var(--muted)}
+.new{background:#7fb07a;color:#fff;border-radius:4px;padding:1px 5px;font-size:10px;font-weight:800;margin-right:4px}
+.apply{display:inline-block;background:var(--brown);color:var(--cream);border-radius:6px;padding:2px 7px;font-size:11px;font-weight:700;margin-top:3px}
+.report .go,.report .ok{border-radius:99px;padding:2px 8px;font-weight:800;font-size:11px;white-space:nowrap}
+.report .go{background:var(--okbg);color:#2f5a2c}.report .ok{background:#eef5e6;color:#4b6b3a}
+.rp-foot{margin:10px 0 0;color:var(--muted)}
+@media(max-width:600px){.rp-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.runners{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:4px 0 12px}
+.runners a{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px;font-size:13.5px;text-decoration:none;color:var(--ink)}
+.runners a:hover{border-color:var(--brown)}
+.runners b{display:block;color:var(--brown);font-size:15px;margin-bottom:3px}
+@media(max-width:900px){.runners{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:420px){.runners{grid-template-columns:1fr}}
+@media(max-width:900px){.agents,.crit,.summary{grid-template-columns:1fr}.tools{grid-template-columns:repeat(2,minmax(0,1fr))}.flow{grid-template-columns:1fr}.st .lbl{display:none}.st.on .lbl{display:inline}}
+@media(max-width:600px){.grid{grid-template-columns:1fr}.analysis{grid-template-columns:1fr;justify-items:center}.tasks{width:100%}.tools{grid-template-columns:1fr}.actions .btn{flex:1;justify-content:center}.scale-l{font-size:10px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+<style>
+.events{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.evgroup h3{margin-bottom:8px}
+.evgroup .chips{gap:8px}
+.verdict{border-radius:20px;padding:20px;border:1.5px solid var(--brown);background:#fff}
+.verdict .cat{display:inline-block;font:800 12px Inter,Arial,sans-serif;letter-spacing:.1em;padding:6px 12px;border-radius:99px;margin-bottom:10px}
+.cat.utility{background:#e5f0dc;color:#2f5a2c}.cat.marketing{background:#ffe1ec;color:#8a2450}.cat.auth{background:#e3ecf6;color:#2c4a66}
+.verdict ul{margin:8px 0 0;padding-left:20px}
+.compare{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:14px}
+.compare div{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px;font-size:14px}
+.compare b{display:block;color:var(--brown);margin-bottom:6px}
+.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 18px}
+.preview{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:20px;align-items:start}
+.phone{background:#e5ddd5;border-radius:22px;padding:18px;min-height:280px}
+.bubble{background:#fff;border-radius:10px;padding:10px 12px;font-size:14px;line-height:1.45;box-shadow:0 1px 1px rgba(0,0,0,.12);white-space:pre-wrap;word-break:break-word}
+.bubble .hdr{font-weight:700;margin-bottom:4px}
+.bubble .ftr{color:#8a8a8a;font-size:12px;margin-top:6px}
+.btns{display:flex;flex-direction:column;gap:4px;margin-top:6px}
+.btns span{background:#fff;border-radius:10px;text-align:center;padding:8px;color:#0b7fd4;font-size:14px;box-shadow:0 1px 1px rgba(0,0,0,.12)}
+.checks{list-style:none;margin:12px 0 0;padding:0;display:flex;flex-direction:column;gap:6px}
+.checks li{border-radius:12px;padding:9px 12px;font-size:14px;background:#fff;border:1px solid var(--line)}
+.checks li.ok{border-color:#9cc59a;background:#f2f8ee}.checks li.warn{border-color:#e7c66a;background:#fff8e1}.checks li.bad{border-color:#e7a29a;background:#fdf0ee}
+.vars{display:flex;flex-direction:column;gap:8px;margin-top:10px}
+.vars label{display:grid;grid-template-columns:52px 1fr;gap:8px;align-items:center;font-size:14px;font-weight:700;color:var(--brown)}
+@media(max-width:900px){.events,.fields,.preview,.compare{grid-template-columns:1fr}}
+</style>
+<body>
+<div class="wrap">
+<header class="top">
+  <a class="logo" href="/" aria-label="Voltar ao portfólio">JA.</a>
+  <nav class="pills" aria-label="Atalhos"><a class="pill" href="/skills/">Skills de IA</a><a class="pill" href="#diferenca">Utility x Marketing</a></nav>
+</header>
+
+<section class="hero">
+  <div class="eyebrow">Templates de WhatsApp · grátis</div>
+  <h1>Monte o seu template<br>de WhatsApp aprovado</h1>
+  <p class="lead">Escolha o que vai disparar a mensagem. A página descobre se é Utility, Marketing ou Autenticação, monta o texto, confere o que costuma ser reprovado e entrega o código pronto para enviar à Meta.</p>
+</section>
+
+<main class="card" id="wizard">
+  <p class="notice"><b>Nada sai do seu navegador.</b> O texto e os exemplos que você digitar ficam só aqui.</p>
+  <ol class="stepper" id="stepper" aria-label="Etapas"></ol>
+
+  <div class="panel" data-step="0">
+    <div class="eyebrow">Passo 1</div>
+    <h2>O que vai disparar a mensagem?</h2>
+    <p class="sub">Pense no motivo de enviar. A categoria depende disso, não do texto.</p>
+    <div class="events">
+      <div class="evgroup"><h3>A pessoa fez alguma coisa</h3><div class="chips" id="evU"></div></div>
+      <div class="evgroup"><h3>Eu quero vender ou chamar a atenção</h3><div class="chips" id="evM"></div></div>
+    </div>
+    <div class="evgroup" style="margin-top:16px"><h3>Segurança</h3><div class="chips" id="evA"></div></div>
+    <p class="err" id="err0" role="alert"></p>
+  </div>
+
+  <div class="panel" data-step="1" hidden>
+    <div class="eyebrow">Passo 2</div>
+    <h2>A categoria certa</h2>
+    <div id="verdict"></div>
+    <fieldset style="margin-top:16px"><legend>Vai ter desconto, cupom, convite ou "aproveite" na mensagem?</legend><div class="chips" id="promo"></div></fieldset>
+    <p class="hint" id="promoHint"></p>
+  </div>
+
+  <div class="panel" data-step="2" hidden>
+    <div class="eyebrow">Passo 3</div>
+    <h2>Dados do seu negócio</h2>
+    <p class="sub">Os exemplos das variáveis precisam parecer reais. É assim que a Meta entende a mensagem.</p>
+    <div class="fields">
+      <label class="f">Nome do negócio<input type="text" id="negocio" placeholder="Ex.: Loja Aurora"></label>
+      <label class="f">Contato para o rodapé <small>Opcional. Sem variáveis.</small><input type="text" id="contato" placeholder="Ex.: SAC 0800 000 0000"></label>
+      <label class="f full">Link do botão <small>Começa com https://</small><input type="text" id="link" placeholder="https://seusite.com.br/pedidos"></label>
+    </div>
+    <h3 style="margin-top:18px">Exemplos das variáveis</h3>
+    <div class="vars" id="vars"></div>
+  </div>
+
+  <div class="panel" data-step="3" hidden>
+    <div class="eyebrow">Passo 4</div>
+    <h2>O seu template</h2>
+    <p class="sub">Edite o texto se quiser. A checagem roda a cada letra.</p>
+    <div class="preview">
+      <div>
+        <label class="f">Nome do template<input type="text" id="nome"></label>
+        <label class="f" style="margin-top:10px">Cabeçalho <small>Opcional, até 60 caracteres.</small><input type="text" id="hdr"></label>
+        <label class="f" style="margin-top:10px">Texto principal<textarea id="body" style="min-height:150px"></textarea></label>
+        <ul class="checks" id="checks"></ul>
+      </div>
+      <div class="phone" aria-label="Como a mensagem aparece"><div class="bubble" id="bubble"></div><div class="btns" id="pbtns"></div></div>
+    </div>
+  </div>
+
+  <div class="panel" data-step="4" hidden>
+    <div class="eyebrow">Passo 5</div>
+    <h2>Pronto para enviar à Meta</h2>
+    <p class="sub">Cole no Gerenciador do WhatsApp ou envie pela API. O código já leva os exemplos das variáveis.</p>
+    <textarea class="prompt" id="json" spellcheck="false" aria-label="Código do template"></textarea>
+    <div class="toolbar"><button type="button" class="btn main small" id="copyJson">Copiar código</button><button type="button" class="btn ghost small" id="copyTxt">Copiar só o texto</button></div>
+    <ul class="checklist" style="margin-top:16px">
+      <li>No Gerenciador do WhatsApp, escolha a mesma categoria mostrada aqui.</li>
+      <li>Se vier reprovado, leia o motivo e volte ao passo 4. Reprovação por categoria costuma resolver tirando a parte de venda.</li>
+      <li>Marketing pede permissão (opt-in) da pessoa para receber mensagens.</li>
+    </ul>
+  </div>
+
+  <div class="actions">
+    <button type="button" class="btn ghost" id="back">← Voltar</button>
+    <button type="button" class="btn main" id="next">Continuar →</button>
+  </div>
+</main>
+
+<section class="block card" id="diferenca" aria-labelledby="dif-t">
+  <div class="eyebrow">Em um minuto</div>
+  <h2 id="dif-t">Utility, Marketing ou Autenticação?</h2>
+  <p class="sub">A pergunta que decide: essa mensagem seria útil mesmo que a pessoa não quisesse comprar nada?</p>
+  <div class="compare">
+    <div><b>Utility</b>Responde a algo que a pessoa fez: pedido, pagamento, agendamento, entrega, cobrança, chamado. Tom neutro, sem oferta.</div>
+    <div><b>Marketing</b>Iniciativa sua: promoção, lançamento, carrinho abandonado, convite, reativação. Pode vender, mas pede permissão para receber.</div>
+    <div><b>Autenticação</b>Só código de verificação. O texto é padrão da Meta; você escolhe o botão de copiar o código.</div>
+  </div>
+  <div class="lessons" style="margin-top:16px">
+    <details><summary><span class="num">!</span>As pegadinhas mais comuns</summary><div>
+      <ul><li><b>Carrinho abandonado é Marketing</b>, mesmo parecendo um aviso.</li><li><b>Lembrete de boleto é Utility</b>, desde que não ofereça desconto para pagar.</li><li><b>"Seu pedido saiu, aproveite 10% na próxima"</b>: a segunda parte transforma tudo em Marketing. Separe em dois templates.</li><li><b>Pesquisa de satisfação</b> costuma ser tratada como Marketing; ligada a uma compra específica, pode passar como Utility.</li><li><b>Exemplos de variáveis genéricos</b> ("nome", "data") aumentam a chance de reprovação. Use exemplos reais.</li></ul>
+    </div></details>
+    <details><summary><span class="num">?</span>Por que isso importa</summary><div>
+      <p>Utility costuma custar menos que Marketing e entrega com mais confiança. Se a Meta perceber venda num template Utility, ela reprova ou muda a categoria. Confira sempre a tabela de preços atual da Meta.</p>
+    </div></details>
+  </div>
+</section>
+
+<footer class="foot">
+  <span>Criado por <b>Jaqueline Amaro</b> a partir da skill de templates de WhatsApp.</span>
+  <span>Uso livre com crédito, sem fins comerciais (CC BY-NC 4.0).</span>
+</footer>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+(function(){
+'use strict';
+var $=function(id){return document.getElementById(id)};
+var STEPS=['Motivo','Categoria','Dados','Texto','Código'];
+var EV={
+ pedido:{g:'U',label:'Fez um pedido',slug:'pedido_confirmado',hdr:'Pedido recebido',body:'Olá {{1}}, recebemos o seu pedido {{2}} no valor de {{3}}. Vamos avisar por aqui quando ele for enviado.',vars:['Nome do cliente','Número do pedido','Valor'],ex:['Maria Silva','PED-2026-001234','R$ 189,90'],btn:{t:'URL',x:'Ver pedido'}},
+ envio:{g:'U',label:'Pedido foi enviado',slug:'pedido_enviado',hdr:'Pedido a caminho',body:'Olá {{1}}, o seu pedido {{2}} foi enviado. A previsão de entrega é {{3}}. Acompanhe pelo botão abaixo.',vars:['Nome do cliente','Número do pedido','Data prevista'],ex:['Maria Silva','PED-2026-001234','05/12/2026'],btn:{t:'URL',x:'Rastrear pedido'}},
+ agenda:{g:'U',label:'Marcou um horário',slug:'agendamento_confirmado',hdr:'',body:'Olá {{1}}, a sua {{2}} está confirmada para {{3}} às {{4}}. Use os botões abaixo para confirmar ou remarcar.',vars:['Nome do cliente','Serviço','Data','Horário'],ex:['Maria Silva','consulta','10/12/2026','14h30'],btn:{t:'QR',x:['Confirmar','Remarcar']}},
+ pagamento:{g:'U',label:'Pagou',slug:'pagamento_aprovado',hdr:'Pagamento confirmado',body:'Olá {{1}}, confirmamos o pagamento de {{2}} referente a {{3}}. Guarde esta mensagem como comprovante.',vars:['Nome do cliente','Valor','Produto ou serviço'],ex:['Maria Silva','R$ 189,90','assinatura mensal'],btn:null},
+ cobranca:{g:'U',label:'Tem conta a vencer',slug:'fatura_vencimento',hdr:'',body:'Olá {{1}}, a sua fatura de {{2}} vence em {{3}}. O boleto está disponível no botão abaixo.',vars:['Nome do cliente','Valor','Data de vencimento'],ex:['Maria Silva','R$ 89,90','15/12/2026'],btn:{t:'URL',x:'Ver boleto'}},
+ conta:{g:'U',label:'Criou uma conta',slug:'conta_criada',hdr:'',body:'Olá {{1}}, a sua conta foi criada. O seu acesso é pelo e-mail {{2}}. Se não foi você, responda esta mensagem.',vars:['Nome do cliente','E-mail de acesso'],ex:['Maria Silva','maria.silva@email.com'],btn:null},
+ chamado:{g:'U',label:'Abriu um chamado',slug:'chamado_atualizado',hdr:'',body:'Olá {{1}}, o seu chamado {{2}} foi atualizado para: {{3}}. Responda esta mensagem se precisar de ajuda.',vars:['Nome do cliente','Número do chamado','Novo status'],ex:['Maria Silva','#48213','em análise'],btn:null},
+ promocao:{g:'M',label:'Promoção',slug:'promocao_semana',hdr:'Oferta da semana',body:'Olá {{1}}, nesta semana tem {{2}} de desconto em {{3}}. A oferta vale até {{4}}.',vars:['Nome do cliente','Desconto','Produto ou categoria','Data final'],ex:['Maria Silva','20%','toda a linha de verão','08/12/2026'],btn:{t:'URL+QR',x:'Ver ofertas'}},
+ carrinho:{g:'M',label:'Carrinho abandonado',slug:'carrinho_abandonado',hdr:'',body:'Olá {{1}}, você deixou {{2}} no carrinho. Ele continua reservado até {{3}}.',vars:['Nome do cliente','Produto','Data limite'],ex:['Maria Silva','o Tênis Aurora','05/12/2026'],btn:{t:'URL+QR',x:'Finalizar compra'}},
+ lancamento:{g:'M',label:'Lançamento',slug:'lancamento_produto',hdr:'Novidade',body:'Olá {{1}}, chegou {{2}}. Conheça os detalhes pelo botão abaixo.',vars:['Nome do cliente','Produto novo'],ex:['Maria Silva','a coleção de verão 2027'],btn:{t:'URL+QR',x:'Conhecer'}},
+ reativacao:{g:'M',label:'Trazer de volta',slug:'reativacao_cliente',hdr:'',body:'Olá {{1}}, sentimos a sua falta. Preparamos {{2}} para a sua próxima compra, válido até {{3}}.',vars:['Nome do cliente','Benefício','Data final'],ex:['Maria Silva','frete grátis','20/12/2026'],btn:{t:'URL+QR',x:'Ver agora'}},
+ convite:{g:'M',label:'Convite para evento',slug:'convite_evento',hdr:'',body:'Olá {{1}}, você está convidada para {{2}}, no dia {{3}}. Garanta a sua vaga pelo botão abaixo.',vars:['Nome do cliente','Evento','Data'],ex:['Maria Silva','a aula aberta de CRM','12/12/2026'],btn:{t:'URL+QR',x:'Garantir vaga'}},
+ codigo:{g:'A',label:'Código de verificação',slug:'codigo_verificacao',hdr:'',body:'{{1}} é o seu código de verificação.',vars:['Código'],ex:['483920'],btn:{t:'COPY',x:'Copiar código'}}
+};
+var PROMO=['desconto','oferta','promoção','promocao','aproveite','grátis','gratis','imperdível','imperdivel','cupom','black friday','liquidação','liquidacao','compre','só hoje','so hoje','últimas unidades','ultimas unidades','exclusivo','corra'];
+var URG=['urgente','última chance','ultima chance','!!!','agora mesmo'];
+var st={step:0,ev:null,promo:false,ex:[]};
+function chipsFor(id,g){var box=$(id);box.innerHTML='';Object.keys(EV).forEach(function(k){if(EV[k].g!==g)return;var b=document.createElement('button');b.type='button';b.className='chip';b.textContent=EV[k].label;b.setAttribute('aria-pressed',st.ev===k);b.onclick=function(){st.ev=k;st.ex=EV[k].ex.slice();st.promo=false;$('body').dataset.custom='';$('hdr').dataset.custom='';['evU','evM','evA'].forEach(function(i){chipsFor(i,{evU:'U',evM:'M',evA:'A'}[i])});$('err0').textContent=''};box.appendChild(b)})}
+function cat(){var e=EV[st.ev];if(!e)return'';if(e.g==='A')return'AUTHENTICATION';if(e.g==='M'||st.promo)return'MARKETING';return'UTILITY'}
+function catLabel(c){return{UTILITY:'Utility',MARKETING:'Marketing',AUTHENTICATION:'Autenticação'}[c]}
+function renderVerdict(){var e=EV[st.ev],c=cat();var why=[];
+ if(c==='UTILITY')why=['A mensagem responde a algo que a pessoa fez: '+e.label.toLowerCase()+'.','Ela é útil mesmo que a pessoa não queira comprar nada.','Mantenha o tom neutro e sem oferta para não ser reprovada ou trocada de categoria.'];
+ else if(c==='MARKETING'&&e.g==='U')why=['O motivo é Utility, mas você quer incluir oferta ou convite. Isso transforma a mensagem em Marketing.','Melhor caminho: dois templates. Um Utility só com o aviso e outro Marketing com a oferta.'];
+ else if(c==='MARKETING')why=['A mensagem é iniciativa sua para vender ou chamar a atenção.','Pede permissão (opt-in) da pessoa para receber mensagens.','Recomendado: um botão "Parar de receber" para quem não quer mais.'];
+ else why=['Só para enviar código de verificação. A Meta usa um texto padrão.','Você escolhe o botão de copiar o código. Não coloque links nem outros textos.'];
+ $('verdict').innerHTML='<div class="verdict"><span class="cat '+(c==='UTILITY'?'utility':c==='MARKETING'?'marketing':'auth')+'">'+catLabel(c).toUpperCase()+'</span><h3>'+e.label+'</h3><ul>'+why.map(function(w){return'<li>'+w+'</li>'}).join('')+'</ul></div>';
+ var box=$('promo');box.innerHTML='';if(e.g!=='U'){box.parentNode.hidden=true;$('promoHint').textContent='';return}box.parentNode.hidden=false;
+ [['Não, só o aviso',false],['Sim, quero incluir',true]].forEach(function(o){var b=document.createElement('button');b.type='button';b.className='chip';b.textContent=o[0];b.setAttribute('aria-pressed',st.promo===o[1]);b.onclick=function(){st.promo=o[1];renderVerdict()};box.appendChild(b)});
+ $('promoHint').textContent=st.promo?'Vamos montar como Marketing. Se quiser manter Utility, volte e escolha "Não".':'';}
+function renderVars(){var e=EV[st.ev];$('vars').innerHTML='';e.vars.forEach(function(v,i){var l=document.createElement('label');l.innerHTML='<span>{{'+(i+1)+'}}</span>';var inp=document.createElement('input');inp.type='text';inp.value=st.ex[i]||'';inp.setAttribute('aria-label',v);inp.placeholder=v;inp.oninput=function(){st.ex[i]=inp.value};l.appendChild(inp);var s=document.createElement('small');s.className='hint';s.textContent=v;s.style.gridColumn='2';l.appendChild(s);$('vars').appendChild(l)})}
+function prefix(){return{UTILITY:'util',MARKETING:'mkt',AUTHENTICATION:'auth'}[cat()]}
+function fillTemplate(){var e=EV[st.ev];if(!$('body').dataset.custom)$('body').value=e.body;if(!$('hdr').dataset.custom)$('hdr').value=cat()==='AUTHENTICATION'?'':e.hdr;$('nome').value=prefix()+'_'+e.slug+'_v1';$('hdr').disabled=cat()==='AUTHENTICATION';$('body').disabled=cat()==='AUTHENTICATION';}
+function buttons(){var e=EV[st.ev],b=e.btn,link=($('link').value||'').trim()||'https://seusite.com.br',out=[];if(!b)return out;
+ if(b.t==='URL'||b.t==='URL+QR')out.push({type:'URL',text:b.x,url:link});
+ if(b.t==='QR')b.x.forEach(function(x){out.push({type:'QUICK_REPLY',text:x})});
+ if(b.t==='URL+QR')out.push({type:'QUICK_REPLY',text:'Parar de receber'});
+ if(b.t==='COPY')out.push({type:'OTP',otp_type:'COPY_CODE',text:b.x});
+ return out}
+function footer(){return cat()==='AUTHENTICATION'?'':(($('negocio').value||'').trim()+(($('contato').value||'').trim()?' | '+$('contato').value.trim():'')).trim()}
+function check(){var c=cat(),body=$('body').value,hdr=$('hdr').value,ftr=footer(),res=[],low=body.toLowerCase();
+ var nums=(body.match(/\{\{(\d+)\}\}/g)||[]).map(function(m){return+m.replace(/\D/g,'')});var uniq=[];nums.forEach(function(n){if(uniq.indexOf(n)<0)uniq.push(n)});uniq.sort(function(a,b){return a-b});
+ var seq=uniq.every(function(n,i){return n===i+1});
+ res.push(seq?['ok','Variáveis em ordem: '+(uniq.length?'{{1}} a {{'+uniq.length+'}}':'nenhuma')+'.']:['bad','As variáveis precisam ser {{1}}, {{2}}, {{3}}... sem pular número.']);
+ if(uniq.length>st.ex.length)res.push(['bad','Há variável sem exemplo. Preencha no passo 3.']);
+ else if(st.ex.slice(0,uniq.length).some(function(x){return!x||/^(nome|data|valor|n[uú]mero|produto|texto)$/i.test(x.trim())}))res.push(['warn','Algum exemplo parece genérico. Use um valor real, como "Maria Silva" ou "15/12/2026".']);
+ else res.push(['ok','Exemplos das variáveis parecem reais.']);
+ if(/^\s*\{\{\d+\}\}/.test(body)&&c!=='AUTHENTICATION')res.push(['bad','O texto não pode começar com variável.']);
+ if(/\{\{\d+\}\}\s*$/.test(body))res.push(['bad','O texto não pode terminar com variável. Coloque um ponto ou uma frase depois.']);
+ if(body.length>1024)res.push(['bad','Texto principal passou de 1024 caracteres ('+body.length+').']);else res.push(['ok','Tamanho do texto: '+body.length+' de 1024.']);
+ if(hdr.length>60)res.push(['bad','Cabeçalho passou de 60 caracteres.']);
+ if(ftr.length>60)res.push(['warn','Rodapé passou de 60 caracteres. Encurte o contato.']);
+ var emo=(body.match(/\p{Extended_Pictographic}/gu)||[]).length;if(emo>5)res.push(['warn','Muitos emojis ('+emo+'). Use até 5.']);
+ if(c==='UTILITY'){var hits=PROMO.filter(function(w){return low.indexOf(w)>-1});if(hits.length)res.push(['bad','Palavra de venda num Utility: "'+hits.join('", "')+'". Isso causa reprovação ou troca para Marketing.']);else res.push(['ok','Sem palavras de venda.'])}
+ var urg=URG.filter(function(w){return low.indexOf(w)>-1});if(urg.length)res.push(['warn','Urgência forte: "'+urg.join('", "')+'". Costuma pesar contra a aprovação.']);
+ if(/https?:\/\/(bit\.ly|tinyurl|t\.co)/i.test(body+$('link').value))res.push(['bad','Link encurtado costuma ser reprovado. Use o endereço completo.']);
+ var link=($('link').value||'').trim();if(buttons().some(function(b){return b.type==='URL'})&&link&&!/^https:\/\//.test(link))res.push(['bad','O link do botão precisa começar com https://.']);
+ if(c==='MARKETING'&&!buttons().some(function(b){return b.text==='Parar de receber'}))res.push(['warn','Recomendado em Marketing: botão "Parar de receber".']);
+ if(!/^[a-z0-9_]{1,512}$/.test($('nome').value))res.push(['bad','Nome do template: só letras minúsculas, números e "_".']);
+ $('checks').innerHTML=res.map(function(r){return'<li class="'+r[0]+'">'+(r[0]==='ok'?'✓ ':r[0]==='warn'?'! ':'✕ ')+r[1].replace(/</g,'&lt;')+'</li>'}).join('');
+ var filled=body;st.ex.forEach(function(x,i){filled=filled.split('{{'+(i+1)+'}}').join(x||'{{'+(i+1)+'}}')});
+ var esc=function(s){return s.replace(/[&<>]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})};
+ $('bubble').innerHTML=(hdr&&c!=='AUTHENTICATION'?'<div class="hdr">'+esc(hdr)+'</div>':'')+esc(filled)+(ftr?'<div class="ftr">'+esc(ftr)+'</div>':'');
+ $('pbtns').innerHTML=buttons().map(function(b){return'<span>'+esc(b.text)+'</span>'}).join('');}
+function buildJson(){var c=cat(),body=$('body').value,hdr=$('hdr').value.trim(),ftr=footer(),comps=[];
+ var nums=(body.match(/\{\{(\d+)\}\}/g)||[]).length?Math.max.apply(null,(body.match(/\{\{(\d+)\}\}/g)).map(function(m){return+m.replace(/\D/g,'')})):0;
+ if(c==='AUTHENTICATION'){comps=[{type:'BODY',add_security_recommendation:true},{type:'BUTTONS',buttons:[{type:'OTP',otp_type:'COPY_CODE',text:'Copiar código'}]}]}
+ else{if(hdr)comps.push({type:'HEADER',format:'TEXT',text:hdr});var b={type:'BODY',text:body};if(nums)b.example={body_text:[st.ex.slice(0,nums)]};comps.push(b);if(ftr)comps.push({type:'FOOTER',text:ftr});var bt=buttons();if(bt.length)comps.push({type:'BUTTONS',buttons:bt})}
+ $('json').value=JSON.stringify({name:$('nome').value,language:'pt_BR',category:c,components:comps},null,2);}
+function go(s){st.step=s;document.querySelectorAll('.panel').forEach(function(p){p.hidden=+p.dataset.step!==s});
+ var ol=$('stepper');ol.innerHTML='';STEPS.forEach(function(n,i){var li=document.createElement('li');li.className='st'+(i===s?' on':'')+(i<s?' done':'');li.innerHTML='<span class="dot">'+(i<s?'✓':(i+1))+'</span><span class="lbl">'+n+'</span>'+(i<STEPS.length-1?'<span class="bar"></span>':'');ol.appendChild(li)});
+ $('back').style.visibility=s===0?'hidden':'visible';$('next').textContent=s===4?'Montar outro':'Continuar →';
+ if(s===1)renderVerdict();if(s===2)renderVars();if(s===3){fillTemplate();check()}if(s===4)buildJson();
+ var h=document.querySelector('.panel:not([hidden]) h2');if(h&&s>0){h.setAttribute('tabindex','-1');h.focus({preventScroll:true})}}
+$('next').onclick=function(){if(st.step===0&&!st.ev){$('err0').textContent='Escolha o que vai disparar a mensagem.';return}if(st.step===4){st.ev=null;['evU','evM','evA'].forEach(function(i){chipsFor(i,{evU:'U',evM:'M',evA:'A'}[i])});go(0);return}go(st.step+1)};
+$('back').onclick=function(){go(Math.max(0,st.step-1))};
+['body','hdr'].forEach(function(id){$(id).addEventListener('input',function(){$(id).dataset.custom='1';check()})});
+['nome','link','negocio','contato'].forEach(function(id){$(id).addEventListener('input',check)});
+function toast(m){var t=$('toast');t.textContent=m;t.classList.add('show');clearTimeout(toast.h);toast.h=setTimeout(function(){t.classList.remove('show')},2200)}
+function copy(text,msg){function fb(){var ta=document.createElement('textarea');ta.value=text;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();try{document.execCommand('copy');toast(msg)}catch(e){toast('Selecione e copie à mão')}ta.remove()}if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(text).then(function(){toast(msg)},fb)}else fb()}
+$('copyJson').onclick=function(){copy($('json').value,'Código copiado')};
+$('copyTxt').onclick=function(){copy($('body').value,'Texto copiado')};
+chipsFor('evU','U');chipsFor('evM','M');chipsFor('evA','A');go(0);
+})();
+</script>
+</body>
+</html>
